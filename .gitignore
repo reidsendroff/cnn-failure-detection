@@ -1,0 +1,11 @@
+checkpoints/
+sample/
+results/
+__pycache__/
+.venv*/
+.env*
+*.pt
+*.npz
+*.ipynb
+*.mp4
+*.tar*

@@ -1,0 +1,8 @@
+# Python 3.11, CPU on Windows or Linux. On CUDA install the matching PyTorch pair first.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1
+torchvision==0.24.1
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
